@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Proyecto Final - Daniel</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 40px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      margin-bottom: 30px;
+    }
+    h1, h2 {
+      color: #333;
+      text-align: center;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #eee;
+    }
+    ul {
+      text-align: left;
+    }
+    ol {
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="card">
+      <h1>Proyecto Final</h1>
+      <p>Por: Daniel Valencia</p>
+    </div>
+
+    <div class="card">
+      <h2>FODA Personal</h2>
+      <table>
+        <tr>
+          <th>Fortalezas</th>
+          <th>Oportunidades</th>
+        </tr>
+        <tr>
+          <td>
+            <ul>
+              <li>Facilidad para socializar y generar conexiones rápidamente</li>
+              <li>Habilidad para construir y mantener relaciones</li>
+              <li>Persona dedicada, diligente y comprometida</li>
+              <li>Proactividad y capacidad de iniciativa</li>
+              <li>Inteligencia y rapidez para aprender</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Juventud con alto potencial de crecimiento profesional</li>
+              <li>Acceso a oportunidades de networking con perfiles de alto nivel</li>
+              <li>Posibilidad de emprender y desarrollar proyectos propios</li>
+              <li>Buen manejo y administración de recursos financieros</li>
+              <li>Mercado laboral en expansión para perfiles dinámicos</li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <th>Debilidades</th>
+          <th>Amenazas</th>
+        </tr>
+        <tr>
+          <td>
+            <ul>
+              <li>Tendencia a la desorganización y a distraerse fácilmente</li>
+              <li>Dificultad para recordar nombres e indicaciones</li>
+              <li>Aburrimiento rápido en tareas repetitivas</li>
+              <li>Olvido de detalles importantes en ocasiones</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Riesgo de olvidar información clave en momentos importantes</li>
+              <li>Posible impacto de la procrastinación en el cumplimiento de metas</li>
+              <li>Competencia con personas más organizadas o disciplinadas</li>
+            </ul>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Filosofía Personal</h2>
+      <p>
+        "Creo en el esfuerzo constante, en la disciplina como base del éxito y en ayudar a los demás para crecer juntos."
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Objetivos SMART</h2>
+      <ol>
+        <li><strong>Objetivo 1:</strong> Ahorrar $20,000 en 12 meses para invertir en mi primer emprendimiento.</li>
+        <li><strong>Objetivo 2:</strong> Leer un libro de negocios cada mes durante 6 meses para mejorar mis conocimientos.</li>
+        <li><strong>Objetivo 3:</strong> Ir al gimnasio 4 veces por semana durante todo el año para mejorar mi salud física.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Reflexión Personal</h2>
+      <p>
+        Me considero una persona con una gran capacidad para conectar con los demás. Disfruto socializar, generar confianza y construir relaciones que aporten valor a mi vida y a la de quienes me rodean. Creo firmemente que el esfuerzo, la dedicación y la proactividad son cualidades que me definen y que me ayudarán a alcanzar mis metas.
+      </p>
+      <p>
+        Al mismo tiempo, soy consciente de que no todo es fortaleza. A veces me cuesta mantenerme organizado y enfocado, y suelo distraerme con facilidad. Estos aspectos representan un reto constante que me recuerda la importancia de trabajar en la disciplina y en el manejo de mi tiempo para no dejar que los detalles importantes se me escapen.
+      </p>
+      <p>
+        Tengo la ventaja de estar en una etapa de mi vida en la que todavía puedo aprender, crecer y experimentar. Sé que el futuro ofrece muchas oportunidades para emprender, desarrollarme profesionalmente y conocer a personas que me inspiren. Por eso, me comprometo a seguir mejorando, a mantenerme abierto al aprendizaje y a no dejar que la procrastinación o la falta de constancia me limiten.
+      </p>
+      <p>
+        Estoy convencido de que, con disciplina y determinación, puedo transformar mis debilidades en aprendizajes y mis oportunidades en logros. Mi visión es clara: crecer como persona y como profesional, siempre con la mentalidad de que cada paso, por pequeño que sea, me acerca a mis sueños.
+      </p>
+    </div>
+
+  </div>
+</body>
+</html>
